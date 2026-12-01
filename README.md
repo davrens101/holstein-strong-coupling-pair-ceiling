@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/holstein-strong-coupling-pair-ceiling; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24414616>
+
 # A strong-coupling ceiling of 6000 t^2/U for electronic pair correlations in the two-dimensional Holstein model
 Research record: [A strong-coupling ceiling of 6000 t²/U for electronic pair correlations in the two-dimensional Holstein model](https://supermatics.io/research/holstein-strong-coupling-pair-ceiling).
 
