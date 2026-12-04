@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24414616>
-
 # A strong-coupling ceiling of 6000 t^2/U for electronic pair correlations in the two-dimensional Holstein model
+
+Verify the finite checks for the two-dimensional Holstein strong-coupling ceiling on electronic pair correlations.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `python replay/replay.py`.
+
 Research record: [A strong-coupling ceiling of 6000 t²/U for electronic pair correlations in the two-dimensional Holstein model](https://doi.org/10.5281/zenodo.24414616).
 
 Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
@@ -154,3 +155,7 @@ supplement record is released under the MIT License.
 AI agents generated the proofs, code and drafts under D. Rens' direction, and separate AI systems carried out
 the independent reviews of the manuscript and of the certificate program. This preprint has not been peer
 reviewed.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
