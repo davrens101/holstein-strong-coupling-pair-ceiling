@@ -1,16 +1,16 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/holstein-strong-coupling-pair-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24414616>
 
 # A strong-coupling ceiling of 6000 t^2/U for electronic pair correlations in the two-dimensional Holstein model
-Research record: [A strong-coupling ceiling of 6000 t²/U for electronic pair correlations in the two-dimensional Holstein model](https://supermatics.io/research/holstein-strong-coupling-pair-ceiling).
+Research record: [A strong-coupling ceiling of 6000 t²/U for electronic pair correlations in the two-dimensional Holstein model](https://doi.org/10.5281/zenodo.24414616).
 
-Davis Rens, SuperMatics Inc. ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
+Davis Rens, SuperMatics (acquired 2026) ([ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)).
 Version 1.0.0.
 
 Paper DOI: <https://doi.org/10.5281/zenodo.24414616>
 Replay supplement DOI: <https://doi.org/10.5281/zenodo.24414618>
-Source: <https://github.com/SuperMatics-Inc/holstein-strong-coupling-pair-ceiling>
+Source: <https://github.com/davrens101/holstein-strong-coupling-pair-ceiling>
 
 ## What this deposit is
 
